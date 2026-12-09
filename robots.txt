@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gelasemi.github.io/portfolio-patricia-firdow/sitemap.xml

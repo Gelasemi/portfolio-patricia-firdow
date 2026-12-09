@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://sitemaps.org"
+        xmlns:image="http://google.com">
+  <url>
+    <loc>https://github.io</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://github.io</image:loc>
+      <image:title>Princesse Patricia Ivoula - Patricia Firdow</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://github.io</image:loc>
+      <image:title>Patricia Firdow en tenue traditionnelle sakalava</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://github.io</image:loc>
+      <image:title>Visite au Rova de Manjakamiadana</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://github.io</image:loc>
+      <image:title>Forum des Rois et Reines d'Afrique en Éthiopie</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://github.io</image:loc>
+      <image:title>Certificat de distinction honorifique - Princesse Patricia Ivoula</image:title>
+    </image:image>
+  </url>
+</urlset>
